@@ -1,0 +1,8 @@
+ function validateForm() 
+{ let name = document.getElementById("name").value; let cls = document.getElementById("class").value; let msg = document.getElementById("message").value;
+
+if (name === "" || cls === "" || msg === "") { alert("Please fill all fields!"); return false; }
+
+alert("Message Sent Successfully!"); return true; }
+
+function toggleMode() { document.body.classList.toggle("dark"); }

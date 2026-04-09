@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krishnavishek sahoo | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body><header class="navbar">
+  <h1>Krishnavishek sahoo</h1>
+  <button onclick="toggleMode()">🌙</button>
+</header><section class="hero">
+  <img src="anshu.webp" alt="Profile Image">
+  <h2 id="greet">Welcome, Krishnavishek!</h2>
+  <p>BSC ITM Student | Future Developer</p>
+</section><section class="card">
+  <h2>About Me</h2>
+  <p>I am a passionate student learning programming and aiming to become a software developer.</p>
+</section><section class="card">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>C Programming</span>
+  </div>
+</section><section class="card">
+  <h2>Marks</h2>
+  <table>
+    <tr><th>Subject</th><th>Marks</th></tr>
+    <tr><td>OS</td><td>80</td></tr>
+    <tr><td>Math</td><td>75</td></tr>
+    <tr><td>C</td><td>85</td></tr>
+  </table>
+</section><section class="card">
+  <h2>Contact</h2>
+  <form onsubmit="return validateForm()">
+    <input type="text" id="name" placeholder="Name">
+    <input type="text" id="class" placeholder="Class">
+    <textarea id="message" placeholder="Message"></textarea>
+    <button type="submit" class="btn">Send</button>
+  </form>
+</section><footer>
+  <p>© 2026 Krishnavishek sahoo</p>
+</footer><script src="script.js"></script></body>
+</html>
